@@ -1,0 +1,47 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+.menu {
+    display: flex;
+    flex-direction: row;
+    align-content: center;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 20px;
+}
+.nav-list {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    text-decoration: none;
+    list-style: none;
+
+}
+.nav-list li a{
+    list-style: none;
+}
+
+.collection-title{
+    text-align: center;
+    width: bold;
+    color: black;
+}
+.collection-contain{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.btn{
+    background-color: lightgreen;
+}
+h2.title {
+    text-align: center;
+}
+
+h1.collection-title {
+    padding: 30px;
+    margin: 30px;
+}
